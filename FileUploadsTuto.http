@@ -1,0 +1,6 @@
+@FileUploadsTuto_HostAddress = http://localhost:5006
+
+GET {{FileUploadsTuto_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
